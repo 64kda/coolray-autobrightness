@@ -1,0 +1,17 @@
+﻿# Сборочные артефакты и локальные секреты
+/build/
+/AutoBrightness/build/
+/.local/
+*.keystore
+*.jks
+*.apk
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# ОС
+Thumbs.db
+desktop.ini
