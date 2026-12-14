@@ -84,6 +84,10 @@
 
 Полная история — в [CHANGELOG.md](CHANGELOG.md).
 
+## Исходный код
+
+Исходники, тесты и документация лежат в отдельном приватном репозитории `coolray-autobrightness-src`. Здесь — страница проекта и релизы APK.
+
 ## Установка
 
 1. Скачайте актуальный APK: **[Releases → последняя версия](https://github.com/64kda/coolray-autobrightness/releases/latest)**.
