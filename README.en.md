@@ -7,7 +7,7 @@
 
 **English** · [Русская версия](README.md)
 
-An app for the stock head unit of **Geely Coolray**: it adjusts screen brightness automatically by sun elevation — brighter by day, softer at twilight and at night. Works offline; the city can be chosen manually or located via GPS/internet.
+An **auto brightness app for the stock Geely Coolray head unit** (Android 4.3): it adjusts screen brightness automatically by sun elevation — brighter by day, softer at twilight and at night. Works offline; the city can be chosen manually or located via GPS/internet. Built for Coolray head units with the 0…9 brightness channel; UI in Russian and English.
 
 - Android 4.3 (API 18), 1920×720 screen
 - no root; uses the stock head-unit brightness channel
@@ -125,3 +125,9 @@ The APK version, SHA-256 and changelog are on the release page.
 ## License
 
 Not defined yet.
+
+## Tags
+
+`Geely Coolray` · `auto brightness` · `screen brightness` · `head unit` · `Android 4.3` · `API 18` · `no root` · `APK` · `RU/EN` · `car app` · `solar` · `sunrise/sunset` · `sideload` · `RU/EN localization`
+
+> Unofficial enthusiast app; not affiliated with Geely. Use at your own risk.
