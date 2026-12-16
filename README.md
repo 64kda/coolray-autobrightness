@@ -1,5 +1,10 @@
 # Автояркость Geely Coolray
 
+> ### ⬇ Скачать актуальный APK
+> **[Releases → последняя версия](https://github.com/64kda/coolray-autobrightness/releases/latest)** · [версия 0.1.26](https://github.com/64kda/coolray-autobrightness/releases/tag/v0.1.26) · [инструкция по установке](INSTALL.md)
+>
+> Android 4.3+ (API 18), 1920×720 · без root · русский / English
+
 **Русский** · [English version](README.en.md)
 
 Приложение для штатной мультимедиа **Geely Coolray**: автоматически регулирует яркость экрана по высоте солнца — днём ярче, в сумерках и ночью мягче. Работает офлайн, город можно выбрать вручную или определить по GPS/интернету.
